@@ -62,6 +62,20 @@
       "owner": "each keeper",
       "status": "ongoing",
       "source": "hand-over"
+    },
+    {
+      "id": "SH-10",
+      "what": "Family navigation and footer on every site (family.md); link to the template",
+      "owner": "each keeper; reference in Site__Health",
+      "status": "todo",
+      "source": "Dinis ~19:11Z"
+    },
+    {
+      "id": "SH-11",
+      "what": "Site__Health tight and professional for go-to-market in days: capture data, link to the family; leave out doctor material",
+      "owner": "cl-1.health.site",
+      "status": "todo",
+      "source": "Dinis ~19:11Z"
     }
   ]
 }
