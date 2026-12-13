@@ -1,9 +1,67 @@
 {
   "backlog": [
     {
-      "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
-      "status": "todo"
+      "id": "SH-01",
+      "what": "Names, repositories and domains",
+      "owner": "Dinis, cl-1.infra",
+      "status": "done",
+      "source": "IaC b0a7f9f, e37aa59"
+    },
+    {
+      "id": "SH-02",
+      "what": "Google sign-in: one Web client per site in sovereign-web-platform",
+      "owner": "Dinis (console), cl-1.gcp",
+      "status": "todo",
+      "source": "cl-1.gcp advice 18:44Z"
+    },
+    {
+      "id": "SH-03",
+      "what": "Template options: question count, label rule, injected config, per-site store prefix",
+      "owner": "cl-1.health.template",
+      "status": "doing",
+      "source": "conductor request 18:40Z"
+    },
+    {
+      "id": "SH-04",
+      "what": "My Knee Score: exact rebuild of the live site (28 pages, every questionnaire), link to health.sovereignweb.site, 'Technology by RiskMandate', Drive storage",
+      "owner": "cl-1.health.mykneescore",
+      "status": "doing",
+      "source": "Dinis 18:33:54Z, 18:41:54Z"
+    },
+    {
+      "id": "SH-05",
+      "what": "Site__Health: white label of the health check by sync script plus thin overlay; keep the multiple-design experiment",
+      "owner": "keeper to start",
+      "status": "todo",
+      "source": "Dinis ~18:44Z"
+    },
+    {
+      "id": "SH-06",
+      "what": "Health metrics v1: upload files to the person's own Drive, details sheet, list and timeline",
+      "owner": "keeper to start",
+      "status": "todo",
+      "source": "Dinis ~18:45Z"
+    },
+    {
+      "id": "SH-07",
+      "what": "Supplements v1: list what you take, photos in your own Drive, tracking",
+      "owner": "to assign",
+      "status": "todo",
+      "source": "Dinis 13:23:11Z, 18:31:26Z"
+    },
+    {
+      "id": "SH-08",
+      "what": "Privacy page on every site: data stays in your Drive; health data is special category under UK GDPR; information, not medical advice",
+      "owner": "each keeper",
+      "status": "todo",
+      "source": "cl-1.gcp 18:44Z; newsroom"
+    },
+    {
+      "id": "SH-09",
+      "what": "Every commit reviewed by cl-1.google.dev and scanned by cl-1.security.semgrep",
+      "owner": "each keeper",
+      "status": "ongoing",
+      "source": "hand-over"
     }
   ]
 }
