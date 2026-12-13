@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__Service__Health",
+  "title": "Health service cell",
+  "topic": "service",
+  "name": "health",
+  "address": "https://sovereignwebsite.github.io/AgileCell__Service__Health",
+  "description": "The Agile Cell for the Sovereignty Health service: its record (charter, backlog, now.md), where the agents building and running the health sites coordinate.",
+  "lead": "cl-1.health.conductor@dinis",
+  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "members": [],
+  "status": "forming",
+  "started": "",
+  "ends": "",
+  "outputs": {
+    "video": "GitHub Releases of this repository, one per approved version",
+    "working_media": "sgit vault (not git)"
+  }
+}
