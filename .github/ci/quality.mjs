@@ -6,6 +6,9 @@ import { join, relative, dirname, posix } from 'node:path';
 import { inflateRawSync } from 'node:zlib';
 const dir = process.argv[2] || '_site';
 const host = existsSync(join(dir, 'CNAME')) ? readFileSync(join(dir, 'CNAME'), 'utf8').trim() : '';
+// On GitHub's address a site is served under /<repository>/ (site/CNAME holds sovereignwebsite.github.io/<repository>),
+// and build.mjs prefixes root-absolute links with it, so strip it before looking a link up in the build.
+const base = host.includes('/') ? `/${host.split('/').slice(1).join('/').replace(/^\/+|\/+$/g, '')}/` : '/';
 const files = []; const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true })) { const p = join(d, e.name); e.isDirectory() ? walk(p) : files.push(p); } }; walk(dir);
 const pages = files.filter((f) => f.endsWith('.html'));
 const results = []; const add = (name, errors, warnings = []) => results.push({ name, errors, warnings });
@@ -20,7 +23,8 @@ for (const p of pages) {
     if (host && u.startsWith(`https://${host}/`)) u = u.slice(`https://${host}`.length);
     if (/^https?:\/\//.test(u)) { if (!external.has(u)) external.set(u, at); continue; }
     const path = u.split('#')[0].split('?')[0]; if (!path) continue;
-    const abs = path.startsWith('/') ? path : posix.join(posix.dirname(at), path);
+    let abs = path.startsWith('/') ? path : posix.join(posix.dirname(at), path);
+    if (base !== '/' && abs.startsWith(base)) abs = '/' + abs.slice(base.length);
     const f = join(dir, decodeURI(abs)); const ok = existsSync(f) && (statSync(f).isFile() || existsSync(join(f, 'index.html')));
     if (!ok) internal.push(`${at}: ${u} is not in the site`);
   }
@@ -68,7 +72,7 @@ const abp = [];
     if (!k || !Array.isArray(k.may_change) || !k.may_change.length) abp.push('policy/abp.json: roles.keeper.may_change is missing');
     if ((k?.branches || []).includes('main')) abp.push('policy/abp.json: no agent may push to main');
     if (/{{[a-z_]+}}/.test(JSON.stringify(p))) abp.push('policy/abp.json: a {{placeholder}} was never filled in');
-    // AgileCell__Service__Health is the repository's name only: the template adds the SovereignWebsite/ prefix itself (sites.b, 21 Nov).
+    // {{repo}} is the repository's name only: the template adds the SovereignWebsite/ prefix itself (sites.b, 21 Nov).
     if (p.repository !== undefined && !/^SovereignWebsite\/[A-Za-z0-9._-]+$/.test(p.repository)) abp.push(`policy/abp.json: repository must be SovereignWebsite/<name>, not ${p.repository}`);
     // The floor (security.b, review 026): a keeper may add rules, never remove the core ones or widen what the pipeline may do.
     const CORE = ["push to main", "print, commit or read a private key or token", "name a private person without their consent", "invent a fact, a price or a customer", "add a server, cookies or tracking"];
