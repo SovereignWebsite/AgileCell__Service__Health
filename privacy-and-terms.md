@@ -14,7 +14,7 @@ Each site keeps its own /privacy/ and /terms/ pages, built from this text, adapt
 
 **What comes to us.** None of your health data. This site has no server and no database of its own; it is a set of web pages that run in your browser and talk only to Google. [If visit counting is on: we count visits to our public pages, without cookies and without seeing who you are; health pages are not counted. Say exactly what is counted.]
 
-**Signing in.** You sign in with Google and allow this site to see your name and email and to use its own files in your Drive (it cannot see your other files). The sign-in is kept, sealed, in this browser tab for up to an hour so a reload does not sign you out. [Site's own Sign out / End session behaviour, as it really works.]
+**Signing in.** You sign in with Google and allow this site to see your name and email and to use its own files in your Drive (it cannot see your other files). The sign-in is kept, sealed, for up to an hour so a reload does not sign you out: [tab mode] in this browser tab; [device mode, G17 v0.10.0 persist 'device', Dinis 14 Dec ~01:43Z "Keep it in local storage"] in this browser, so it survives closing the browser within that hour and anyone using the same browser profile in that hour is signed in. On a shared computer, sign out when you finish. [Site's own Sign out / End session behaviour, as it really works.]
 
 **Deleting.** [How to delete entries in the site.] You can also delete the files in your Google Drive, and remove this site's access at any time in your Google account's security settings.
 
