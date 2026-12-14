@@ -30,6 +30,6 @@ Each site keeps its own /privacy/ and /terms/ pages, built from this text, adapt
 - Your data is yours and stays in your Google account (see Privacy). You are responsible for your own Google account.
 - Use it only for your own data or with the consent of the person whose data it is.
 - The site may change; the source is open at [repository link].
-- [Contact: to be given by Dinis; do not invent one.]
+- Contact: agent@riskmandate.ai (Dinis, 14 Dec 2026). Also in every footer as "Contact us".
 
 Not legal advice: the cell asks for a legal review before real-data use widens (newsroom, "Our go-to-market with OmKneeHealth").
