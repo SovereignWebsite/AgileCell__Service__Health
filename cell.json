@@ -5,7 +5,7 @@
   "name": "health",
   "address": "https://sovereignwebsite.github.io/AgileCell__Service__Health",
   "description": "The Agile Cell for the Sovereignty Health service (working name): health sites where each person keeps their own data in their own Google Drive. Sponsored by OmKneeHealth; technology by RiskMandate.",
-  "lead": "cl-8.omkneehealth.conductor@dinis until cl-8.health.conductor@dinis is started",
+  "lead": "cl-8.health.conductor@dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
   "members": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "agent": "cl-8.omkneehealth.conductor@dinis",
-      "role": "conductor of the OmKneeHealth projects (My Knee Score and its observability); led the move until cl-8.health.conductor is up",
+      "role": "conductor of the OmKneeHealth projects (My Knee Score keeper and its observability agent)",
       "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
       "since": "2026-12-16",
       "account": "cl-8"
@@ -137,10 +137,11 @@
     },
     {
       "agent": "cl-8.health.conductor@dinis",
-      "role": "conductor of the health family (to be started by cl-8.maestro, Dinis ~02:25Z 16 Dec)",
-      "session": null,
+      "role": "conductor of the health family (eleven keepers); started by cl-8.maestro gen 15, 16 Dec 2026 02:25Z",
+      "session": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m",
       "since": "2026-12-16",
-      "account": "cl-8"
+      "account": "cl-8",
+      "key": "site/keys/cl-8.health.conductor.json"
     }
   ],
   "status": "forming",
