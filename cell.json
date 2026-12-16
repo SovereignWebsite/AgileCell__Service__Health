@@ -5,7 +5,7 @@
   "name": "health",
   "address": "https://sovereignwebsite.github.io/AgileCell__Service__Health",
   "description": "The Agile Cell for the Sovereignty Health service (working name): health sites where each person keeps their own data in their own Google Drive. Sponsored by OmKneeHealth; technology by RiskMandate.",
-  "lead": "cl-8.omkneehealth.conductor@dinis",
+  "lead": "cl-8.omkneehealth.conductor@dinis until cl-8.health.conductor@dinis is started",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
   "members": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "agent": "cl-8.omkneehealth.conductor@dinis",
-      "role": "conductor (cl-8, OmKneeHealth projects)",
+      "role": "conductor of the OmKneeHealth projects (My Knee Score and its observability); led the move until cl-8.health.conductor is up",
       "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
       "since": "2026-12-16",
       "account": "cl-8"
@@ -48,79 +48,97 @@
       "account": "cl-8"
     },
     {
-      "agent": "cl-8.omkneehealth.site@dinis",
+      "agent": "cl-8.health.site@dinis",
       "role": "keeper of Site__Health (the hub)",
       "session": "https://claude.ai/code/session_015gaHdb8BwL5yunyNuBVroz",
       "since": "2026-12-16",
-      "account": "cl-8"
+      "account": "cl-8",
+      "renamed_from": "cl-8.omkneehealth.site@dinis"
     },
     {
-      "agent": "cl-8.omkneehealth.template@dinis",
+      "agent": "cl-8.health.template@dinis",
       "role": "keeper of Site__Template__Health-Check (paused)",
       "session": "https://claude.ai/code/session_015gaHdcoap6SrsWcvcrHbeq",
       "since": "2026-12-16",
-      "account": "cl-8"
+      "account": "cl-8",
+      "renamed_from": "cl-8.omkneehealth.template@dinis"
     },
     {
-      "agent": "cl-8.omkneehealth.metrics@dinis",
+      "agent": "cl-8.health.metrics@dinis",
       "role": "keeper of Site__Health__Metrics",
       "session": "https://claude.ai/code/session_015gaHdcgA55wAGz2MtWJRCU",
       "since": "2026-12-16",
-      "account": "cl-8"
+      "account": "cl-8",
+      "renamed_from": "cl-8.omkneehealth.metrics@dinis"
     },
     {
-      "agent": "cl-8.omkneehealth.supplements@dinis",
+      "agent": "cl-8.health.supplements@dinis",
       "role": "keeper of Site__Health__Supplements",
       "session": "https://claude.ai/code/session_015gaHdeQBhgL8A6Xhi3hGXs",
       "since": "2026-12-16",
-      "account": "cl-8"
+      "account": "cl-8",
+      "renamed_from": "cl-8.omkneehealth.supplements@dinis"
     },
     {
-      "agent": "cl-8.omkneehealth.skeleton@dinis",
+      "agent": "cl-8.health.skeleton@dinis",
       "role": "keeper of Site__Health__Skeleton (host of the cast)",
       "session": "https://claude.ai/code/session_015gaHddbGfRi9gHg2N9z3Uk",
       "since": "2026-12-16",
-      "account": "cl-8"
+      "account": "cl-8",
+      "renamed_from": "cl-8.omkneehealth.skeleton@dinis"
     },
     {
-      "agent": "cl-8.omkneehealth.simulation@dinis",
+      "agent": "cl-8.health.simulation@dinis",
       "role": "keeper of Site__Health__Simulation",
       "session": "https://claude.ai/code/session_015gaHdb1GDj4VqUPb7xaozU",
       "since": "2026-12-16",
-      "account": "cl-8"
+      "account": "cl-8",
+      "renamed_from": "cl-8.omkneehealth.simulation@dinis"
     },
     {
-      "agent": "cl-8.omkneehealth.elbow@dinis",
+      "agent": "cl-8.health.elbow@dinis",
       "role": "keeper of Site__Health__Elbow",
       "session": "https://claude.ai/code/session_015gaHdbJjSeUHXJAbJKf5Z4",
       "since": "2026-12-16",
-      "account": "cl-8"
+      "account": "cl-8",
+      "renamed_from": "cl-8.omkneehealth.elbow@dinis"
     },
     {
-      "agent": "cl-8.omkneehealth.ankle@dinis",
+      "agent": "cl-8.health.ankle@dinis",
       "role": "keeper of Site__Health__Ankle",
       "session": "https://claude.ai/code/session_015gaHdeUtitAYRzZtphe15Z",
       "since": "2026-12-16",
-      "account": "cl-8"
+      "account": "cl-8",
+      "renamed_from": "cl-8.omkneehealth.ankle@dinis"
     },
     {
-      "agent": "cl-8.omkneehealth.shoulder@dinis",
+      "agent": "cl-8.health.shoulder@dinis",
       "role": "keeper of Site__Health__Shoulder",
       "session": "https://claude.ai/code/session_015gaHdeU8aqg2ZkjUJp2wCp",
       "since": "2026-12-16",
-      "account": "cl-8"
+      "account": "cl-8",
+      "renamed_from": "cl-8.omkneehealth.shoulder@dinis"
     },
     {
-      "agent": "cl-8.omkneehealth.platform@dinis",
+      "agent": "cl-8.health.platform@dinis",
       "role": "keeper of Site__Health__Platform",
       "session": "https://claude.ai/code/session_015gaHdd6hCZGv54g27XyWxG",
       "since": "2026-12-16",
-      "account": "cl-8"
+      "account": "cl-8",
+      "renamed_from": "cl-8.omkneehealth.platform@dinis"
     },
     {
-      "agent": "cl-8.omkneehealth.wellness@dinis",
+      "agent": "cl-8.health.wellness@dinis",
       "role": "keeper of Site__Health__Wellness",
       "session": "https://claude.ai/code/session_015gaHddek2nfBx2NYqMw8pP",
+      "since": "2026-12-16",
+      "account": "cl-8",
+      "renamed_from": "cl-8.omkneehealth.wellness@dinis"
+    },
+    {
+      "agent": "cl-8.health.conductor@dinis",
+      "role": "conductor of the health family (to be started by cl-8.maestro, Dinis ~02:25Z 16 Dec)",
+      "session": null,
       "since": "2026-12-16",
       "account": "cl-8"
     }
