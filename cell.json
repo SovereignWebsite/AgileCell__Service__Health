@@ -142,6 +142,13 @@
       "since": "2026-12-16",
       "account": "cl-8",
       "key": "site/keys/cl-8.health.conductor.json"
+    },
+    {
+      "agent": "cl-8.health.observability@dinis",
+      "role": "observability (visit counting and drain) for the health family sites",
+      "session": "https://claude.ai/code/session_015gaHdekpBQ5i9vE1tc5pRv",
+      "since": "2026-12-16",
+      "account": "cl-8"
     }
   ],
   "status": "forming",
