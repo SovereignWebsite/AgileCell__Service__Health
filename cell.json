@@ -149,6 +149,13 @@
       "session": "https://claude.ai/code/session_015gaHdekpBQ5i9vE1tc5pRv",
       "since": "2026-12-16",
       "account": "cl-8"
+    },
+    {
+      "agent": "cl-8.health.drive-lab@dinis",
+      "role": "Drive storage experiments (browser test harness, synthetic data)",
+      "session": "https://claude.ai/code/session_015gaHdcVbLRdW9RUdVb9hyz",
+      "since": "2026-12-18",
+      "account": "cl-8"
     }
   ],
   "status": "forming",
