@@ -156,6 +156,13 @@
       "session": "https://claude.ai/code/session_015gaHdcVbLRdW9RUdVb9hyz",
       "since": "2026-12-18",
       "account": "cl-8"
+    },
+    {
+      "agent": "cl-8.health.graph@dinis",
+      "role": "semantic knowledge graphs of health questionnaires (RAND-36 standard plus open instruments and our extensions)",
+      "session": "https://claude.ai/code/session_015gaHdbFTk5Ua7cKem7gATU",
+      "since": "2026-12-18",
+      "account": "cl-8"
     }
   ],
   "status": "forming",
